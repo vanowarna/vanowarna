@@ -79,8 +79,8 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=Ne3ko0AA
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vanowarna/vanowarna/output/snake-dark.svg">
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/vanowarna/vanowarna/output/snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/snake-name-dark.svg">
+  <img alt="A snake wanders a dot grid and eats the dots that spell VANOWARNA" src="assets/snake-name-light.svg" width="100%">
 </picture>
 
 <p align="center"><sub><code>Mad, not mindless.</code></sub></p>
